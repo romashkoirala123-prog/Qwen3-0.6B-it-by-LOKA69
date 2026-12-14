@@ -1,0 +1,5 @@
+streamlit
+sqlite-vec
+sentence-transformers
+openai
+pypdf
