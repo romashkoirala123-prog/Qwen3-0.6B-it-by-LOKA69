@@ -1,5 +1,7 @@
-streamlit
-sqlite-vec
-sentence-transformers
-openai
-pypdf
+streamlit>=1.38.0
+sqlite-vec>=0.1.6
+safetensors>=0.4.3
+torch>=2.2.0
+pypdf>=4.3.0
+transformers>=4.44.0
+fastembed>=0.3.6
